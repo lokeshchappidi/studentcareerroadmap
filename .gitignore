@@ -1,8 +1,10 @@
-env/
+# Python
 __pycache__/
 *.pyc
-db.sqlite3
-roadmap_db.sqlite3
-*.log
-*.env
-.DS_Store
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+env/
