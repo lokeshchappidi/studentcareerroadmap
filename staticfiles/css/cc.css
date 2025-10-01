@@ -1,0 +1,362 @@
+/* ==================== Quick Facts ==================== */
+.quick-facts h3 {
+  font-size: 1.3rem; /* default for desktops */
+}
+
+.quick-facts p {
+  font-size: 1rem;
+}
+
+.quick-facts {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* ==================== Navbar / Header ==================== */
+/* Sticky header with shadow */
+.blog-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 10px 0;
+  transition: all 0.3s ease;
+}
+
+/* Default spacing for mobile and tablets */
+.nav a {
+  padding: 8px 14px;
+  margin: 5px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: #f8f9fa;
+  text-decoration: none;
+  display: inline-block;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for navbar links */
+.nav a:hover {
+  background-color: #0a9aed;
+  color: #fff;
+  border-color: #0a9aed;
+  transform: translateY(-2px);
+}
+
+/* Bigger spacing for laptops/desktops */
+@media (min-width: 992px) {
+  .nav a {
+    margin: 10px 20px;
+    padding: 10px 22px;
+    font-size: 1.1rem;
+  }
+}
+
+/* ==================== Header Logo / Project Title ==================== */
+.blog-header-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #343a40;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+/* Gradient effect for title */
+.title-gradient {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Icon next to title */
+.title-icon {
+  font-size: 1.8rem;
+  margin-right: 8px;
+  color: #007bff;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect on title and icon */
+.blog-header-logo:hover .title-icon {
+  transform: rotate(15deg);
+  color: #00c6ff;
+}
+.blog-header-logo:hover .title-gradient {
+  color: #0056b3; /* fallback hover color */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Responsive font size for header */
+@media (max-width: 768px) {
+  .blog-header-logo {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 576px) {
+  .blog-header-logo {
+    font-size: 1.2rem;
+    justify-content: center;
+  }
+}
+
+/* ==================== Cards / Featured Posts ==================== */
+.card h3 {
+  font-size: 1.2rem;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* ==================== Jumbotron / Hero ==================== */
+/* ==================== Medium Jumbotron ==================== */
+.jumbotron {
+    min-height: 250px;               /* medium height */
+    padding-top: 40px;
+    padding-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Lighter overlay to make image visible but text readable */
+.jumbotron::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Container inside jumbotron */
+.jumbotron .container {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+/* Title styling */
+.jumbotron h1 {
+    font-size: 2rem;                 /* medium size title */
+    font-weight: 700;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+/* Description styling */
+.jumbotron p.lead {
+    font-size: 1rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    margin-bottom: 15px;
+}
+
+/* Explore More button */
+.jumbotron .btn {
+    font-weight: 400;
+    padding: 8px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.jumbotron .btn:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .jumbotron {
+        min-height: 220px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .jumbotron h1 {
+        font-size: 1.6rem;
+    }
+
+    .jumbotron p.lead {
+        font-size: 0.95rem;
+    }
+
+    .jumbotron .btn {
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .jumbotron {
+        min-height: 180px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .jumbotron h1 {
+        font-size: 1.3rem;
+    }
+
+    .jumbotron p.lead {
+        font-size: 0.85rem;
+    }
+
+    .jumbotron .btn {
+        padding: 5px 12px;
+        font-size: 0.8rem;
+    }
+}
+
+/* ==================== Responsive adjustments ==================== */
+@media (max-width: 576px) {
+  .quick-facts h3 { font-size: 1.1rem; }
+  .quick-facts p { font-size: 0.9rem; }
+  .card h3 { font-size: 1.1rem; }
+  .nav a { font-size: 0.85rem; padding: 6px 10px; }
+}
+
+/* ==================== Container Width ==================== */
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+
+/* ==================== Navbar Horizontal Scroll on Small Devices ==================== */
+@media (max-width: 991px) {
+  .nav { overflow-x: auto; white-space: nowrap; }
+  .nav a { display: inline-block; margin-right: 10px; }
+}
+.nav { scroll-behavior: smooth; }
+
+/* ==================== Misc Improvements ==================== */
+.blog-main, .blog-sidebar { margin-top: 20px; }
+.blog-sidebar .card {
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+.blog-footer {
+  background-color: #222;
+  color: #eee;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* ==================== Login/Register Mobile Fix ==================== */
+/* Header row adjustments */
+/* ==================== Desktop View Fix for Header (min-width: 992px) ==================== */
+/* ==================== Center Search Bar on Desktop (min-width: 992px) ==================== */
+@media (min-width: 992px) {
+  .header-row .header-bottom {
+    display: flex;
+    justify-content: space-between; /* space between search and buttons */
+    align-items: center;
+    width: 100%;
+  }
+
+  /* Center the form in remaining space */
+  .header-row form {
+    margin: 0 auto;      /* centers the search form */
+    display: flex;
+    gap: 5px;
+    flex: 0 0 auto;      /* keep size fixed */
+  }
+
+  .header-row input.form-control {
+    width: 250px;        /* fixed width for desktop */
+  }
+
+  .header-row button {
+    padding: 6px 14px;
+    font-size: 0.9rem;
+  }
+
+  .header-row .auth-buttons {
+    margin-left: auto;    /* push login/register to right */
+    display: flex;
+    gap: 10px;
+  }
+
+  .header-row .auth-buttons .btn {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ==================== Mobile View Fix for Header (max-width: 576px) ==================== */
+@media (max-width: 576px) {
+  .header-row {
+    flex-direction: column; /* stack vertically */
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  /* Title stays full width on top */
+  .blog-header-logo {
+    text-align: center;
+    flex: 1 1 100%;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+  }
+
+  /* Row below title for search + buttons */
+  .header-row .header-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+  }
+
+  /* Search + Go */
+  .header-row form {
+    flex: 1 1 55%;
+    display: flex;
+    gap: 5px;
+    margin-bottom: 0;
+  }
+
+  .header-row input.form-control {
+    flex: 1;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+
+  .header-row button {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  /* Login/Register buttons on right side */
+  .header-row .auth-buttons {
+    flex: 1 1 40%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+  }
+
+  .header-row .auth-buttons .btn {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+}
+
+/* Remove horizontal white space on mobile */
+body {
+  overflow-x: hidden;
+}
+
+
+
+.blog-footer a { color: #00c6ff; text-decoration: none; }
+.blog-footer a:hover { text-decoration: underline; }
