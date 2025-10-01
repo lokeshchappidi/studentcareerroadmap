@@ -28,6 +28,7 @@ class Blog(models.Model):
     featured_image=models.ImageField(upload_to='uploads/%y/%m/%d')
     short_description=models.TextField(max_length=500)
     blog_body=models.TextField(max_length=2000)
+    quick_facts = models.TextField(blank=True, null=True)
     status=models.CharField(max_length=20,choices=STATUS_CHOICES,default="Draft")
     is_featured=models.BooleanField(default=True)
     created_at=models.DateTimeField(auto_now_add=True)
